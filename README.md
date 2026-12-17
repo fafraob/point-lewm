@@ -1,5 +1,16 @@
 <div align="center">
+
+<a href="https://github.com/fafraob/point-lewm/graphs/contributors"><img src="https://img.shields.io/github/contributors/fafraob/point-lewm?style=flat&color=1d4ed8" alt="Contributors"></a>
+<a href="https://github.com/fafraob/point-lewm/forks"><img src="https://img.shields.io/github/forks/fafraob/point-lewm?style=flat&color=0891b2" alt="Forks"></a>
+<a href="https://github.com/fafraob/point-lewm/stargazers"><img src="https://img.shields.io/github/stars/fafraob/point-lewm?style=flat&color=059669" alt="Stars"></a>
+<a href="https://github.com/fafraob/point-lewm/issues"><img src="https://img.shields.io/github/issues/fafraob/point-lewm?style=flat&color=ca8a04" alt="Issues"></a>
+
 <h1>Does Latent Planning Survive Point Clouds?<br>Action-Conditioned JEPA World Models for Geometric Observations and Goals</h1>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/iclr2027_dark.svg">
+  <img src="assets/iclr2027_light.svg" width="430" alt="Accepted at ICLR 2027">
+</picture>
 
 [**Fabio F. Oberweger**](https://scholar.google.com/citations?user=njm6I3wAAAAJ)<sup>&ast;&dagger;</sup>,
 [**Michael Schwingshackl**](https://scholar.google.com/citations?user=fsvMYQYAAAAJ)<sup>&ast;</sup> &
@@ -10,9 +21,9 @@ Center for Vision, Automation & Control
 
 &ast;joint first authors &emsp; &dagger;correspondence
 
-<a href="https://arxiv.org/abs/2608.29434"><img src="https://img.shields.io/badge/arXiv-2608.29434-red" alt="Paper"></a>
-<a href="https://fafraob.github.io/point-lewm/"><img src="https://img.shields.io/badge/Project_Page-point--lewm-green" alt="Project Page"></a>
-<a href="https://huggingface.co/collections/fafraob/point-lewm-point-delta-jepa-and-more-6aba3f4ea8842e5c1f72d6e5"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Datasets_%26_Checkpoints-blue" alt="Hugging Face"></a>
+<a href="https://arxiv.org/abs/2608.29434"><img src="https://img.shields.io/badge/arXiv-2608.29434-1d4ed8" alt="Paper"></a>
+<a href="https://fafraob.github.io/point-lewm/"><img src="https://img.shields.io/badge/Project_Page-point--lewm-079490" alt="Project Page"></a>
+<a href="https://huggingface.co/collections/fafraob/point-lewm-point-delta-jepa-and-more-6aba3f4ea8842e5c1f72d6e5"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Datasets_%26_Checkpoints-ca8a04" alt="Hugging Face"></a>
 </div>
 
 World models that plan from **point clouds** instead of pixels. Point-LeWM and Point-Delta-JEPA
